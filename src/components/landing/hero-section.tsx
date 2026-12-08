@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { CreditCardIcon } from "@hugeicons/core-free-icons";
-import { ZoctraCard } from "./xpros-card";
+import { PeckCard } from "./xpros-card";
 
 export function HeroSection() {
   return (
@@ -28,7 +28,7 @@ export function HeroSection() {
               </div>
               <p className="mb-5 max-w-[240px] text-[12px] leading-5 text-white/75">
                 Move money, pay people, and keep every balance clear with one
-                Zoctra card.
+                Pecktous card.
               </p>
               <h1 className="font-display text-[clamp(2.1rem,4.6vw,3.6rem)] font-semibold leading-[0.96] tracking-[-0.04em] text-white">
                 Banking
@@ -85,7 +85,7 @@ export function HeroSection() {
                 className="absolute -right-16 top-20 sm:-right-20 sm:top-24 lg:-right-24"
               >
                 <div className="float-med">
-                  <ZoctraCard
+                  <PeckCard
                     className="shadow-[0_28px_70px_rgba(0,0,0,0.28)]"
                     showMeta={false}
                   />
@@ -118,7 +118,7 @@ export function HeroSection() {
               className="float-med relative h-32 w-36 shrink-0 overflow-hidden rounded-[24px]"
             >
               <Image
-                src="/images/zoctra-tile-purple.jpg"
+                src="/images/pecktous-tile-purple.jpg"
                 alt=""
                 fill
                 sizes="144px"
@@ -193,7 +193,7 @@ export function HeroSection() {
               className="float-slow relative h-[7.25rem] w-36 shrink-0 overflow-hidden rounded-[22px]"
             >
               <Image
-                src="/images/zoctra-tile-purple.jpg"
+                src="/images/pecktous-tile-purple.jpg"
                 alt=""
                 fill
                 sizes="144px"

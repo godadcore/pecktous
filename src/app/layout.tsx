@@ -21,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zoctra — Banking built for calm money",
+  title: "Pecktous — Banking built for calm money",
   description:
-    "Zoctra is a modern fintech home for cards, payments, and everyday money — forest green clarity with pastel purple energy.",
+    "Pecktous is a modern fintech home for cards, payments, and everyday money — forest green clarity with pastel purple energy.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

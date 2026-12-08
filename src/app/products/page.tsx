@@ -8,7 +8,7 @@ const products = [
   },
   {
     name: "Everyday card",
-    detail: "Physical Zoctra card for shops, transit, and daily cashback.",
+    detail: "Physical Pecktous card for shops, transit, and daily cashback.",
   },
   {
     name: "Youth card",
@@ -29,8 +29,8 @@ const products = [
 ];
 
 export const metadata = {
-  title: "Products — Zoctra",
-  description: "Explore Zoctra cards and money products.",
+  title: "Products — Pecktous",
+  description: "Explore Pecktous cards and money products.",
 };
 
 export default function ProductsPage() {
@@ -39,7 +39,7 @@ export default function ProductsPage() {
       <PageHero
         eyebrow="Products"
         title="Cards and tools for every kind of money day."
-        description="Pick the Zoctra product that matches how you spend — virtual, everyday, youth, premium, credit, or creator."
+        description="Pick the Pecktous product that matches how you spend — virtual, everyday, youth, premium, credit, or creator."
       />
       <section className="mx-auto grid max-w-[1080px] gap-4 px-4 pb-20 sm:px-6 md:grid-cols-2 lg:px-8">
         {products.map((product, index) => (

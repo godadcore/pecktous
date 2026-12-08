@@ -65,7 +65,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-mute sm:px-6 lg:px-8">
-        <p>© 2026 Zoctra. Money that moves with you.</p>
+        <p>© 2026 Pecktous. Money that moves with you.</p>
         <div className="flex gap-4">
           <Link href="/about" className="hover:text-forest-deep">
             About

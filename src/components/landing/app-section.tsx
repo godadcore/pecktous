@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { ArrowUpRight01Icon } from "@hugeicons/core-free-icons";
-import { ZoctraLogo } from "./zoctra-logo";
+import { PecktousLogo } from "./pecktous-logo";
 
 function PhoneFrame({
   src,
@@ -40,7 +40,7 @@ export function AppSection() {
           className="relative overflow-visible rounded-[36px] bg-forest px-5 pb-6 pt-4 sm:px-8 lg:px-12 lg:pb-7 lg:pt-5"
         >
           <div className="pointer-events-none absolute left-1/2 top-4 -translate-x-1/2">
-            <ZoctraLogo
+            <PecktousLogo
               tone="lilac"
               className="size-10 drop-shadow-[0_0_18px_rgba(201,177,255,0.9)]"
             />
@@ -54,8 +54,8 @@ export function AppSection() {
                 className="absolute left-4 -top-10 z-10 w-[150px] sm:left-10 sm:w-[168px]"
               >
                 <PhoneFrame
-                  src="/images/zoctra-phone-home.jpg"
-                  alt="Zoctra home screen"
+                  src="/images/pecktous-phone-home.jpg"
+                  alt="Pecktous home screen"
                 />
               </motion.div>
 
@@ -65,8 +65,8 @@ export function AppSection() {
                 className="absolute right-2 -top-2 z-20 w-[150px] sm:right-8 sm:w-[168px]"
               >
                 <PhoneFrame
-                  src="/images/zoctra-phone-wallet.jpg"
-                  alt="Zoctra wallet screen"
+                  src="/images/pecktous-phone-wallet.jpg"
+                  alt="Pecktous wallet screen"
                 />
               </motion.div>
             </div>

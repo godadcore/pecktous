@@ -31,7 +31,7 @@ export function PaymentsSection() {
             the noise
           </h2>
           <p className="mt-6 max-w-md text-[13px] leading-6 text-mute">
-            Zoctra keeps everyday spending light — balances, transfers, and bill
+            Pecktous keeps everyday spending light — balances, transfers, and bill
             pay live in one place so you stop hopping between apps just to move
             money.
           </p>
@@ -68,7 +68,7 @@ export function PaymentsSection() {
             <div className="relative mx-auto aspect-[3/4] w-[78%] overflow-hidden rounded-[22px] bg-lilac-soft">
               <Image
                 src="/images/payments-portrait.jpg"
-                alt="Person paying with Zoctra"
+                alt="Person paying with Pecktous"
                 fill
                 sizes="280px"
                 className="object-cover"
@@ -112,7 +112,7 @@ export function PaymentsSection() {
             <div className="relative aspect-[3/4]">
               <Image
                 src="/images/cafe-payment.jpg"
-                alt="Cafe payment with Zoctra"
+                alt="Cafe payment with Pecktous"
                 fill
                 sizes="260px"
                 className="object-cover"

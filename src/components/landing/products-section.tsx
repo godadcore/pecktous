@@ -39,7 +39,7 @@ export function ProductsSection() {
             transition={{ delay: 0.08 }}
             className="max-w-xl text-sm leading-6 text-mute lg:justify-self-end"
           >
-            The Zoctra app is a trusted money home — biometric unlock, spend
+            The Pecktous app is a trusted money home — biometric unlock, spend
             controls, and one-tap freeze so every payment stays yours.
           </motion.p>
         </div>

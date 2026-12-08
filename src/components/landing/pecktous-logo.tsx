@@ -1,11 +1,11 @@
 import { cn } from "@/lib/utils";
 
-type ZoctraLogoProps = {
+type PecktousLogoProps = {
   className?: string;
   tone?: "ink" | "white" | "lilac";
 };
 
-export function ZoctraLogo({ className, tone = "ink" }: ZoctraLogoProps) {
+export function PecktousLogo({ className, tone = "ink" }: PecktousLogoProps) {
   const fill =
     tone === "white" ? "#ffffff" : tone === "lilac" ? "#c9b1ff" : "#1b4332";
 

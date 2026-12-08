@@ -1,5 +1,5 @@
 const items = [
-  "Open a Zoctra card",
+  "Open a Pecktous card",
   "Download the app",
   "Explore products",
   "Start with credit",

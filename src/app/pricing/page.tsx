@@ -21,8 +21,8 @@ const plans = [
 ];
 
 export const metadata = {
-  title: "Pricing — Zoctra",
-  description: "Simple Zoctra plans with no surprise fees.",
+  title: "Pricing — Pecktous",
+  description: "Simple Pecktous plans with no surprise fees.",
 };
 
 export default function PricingPage() {
@@ -31,7 +31,7 @@ export default function PricingPage() {
       <PageHero
         eyebrow="Pricing"
         title="Plans that stay honest."
-        description="Start free, upgrade when you need more room. Every Zoctra plan keeps fees readable and rewards visible."
+        description="Start free, upgrade when you need more room. Every Pecktous plan keeps fees readable and rewards visible."
       />
       <section className="mx-auto grid max-w-[1080px] gap-5 px-4 pb-20 sm:px-6 lg:grid-cols-3 lg:px-8">
         {plans.map((plan) => (

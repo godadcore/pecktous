@@ -1,19 +1,19 @@
 import { cn } from "@/lib/utils";
 import { WireGlobe } from "./wire-globe";
 
-type ZoctraCardProps = {
+type PeckCardProps = {
   className?: string;
   tone?: "lilac" | "forest" | "black";
   compact?: boolean;
   showMeta?: boolean;
 };
 
-export function ZoctraCard({
+export function PeckCard({
   className,
   tone = "lilac",
   compact = false,
   showMeta = true,
-}: ZoctraCardProps) {
+}: PeckCardProps) {
   const isLilac = tone === "lilac";
   const isForest = tone === "forest";
 
@@ -42,10 +42,10 @@ export function ZoctraCard({
           <p
             className={cn(
               "font-display font-semibold tracking-tight",
-              compact ? "text-lg" : "text-[1.55rem]",
+              compact ? "text-base" : "text-[1.35rem]",
             )}
           >
-            ZOCTRA
+            PECKTOUS
           </p>
           {showMeta ? (
             <div
@@ -98,5 +98,4 @@ export function ZoctraCard({
   );
 }
 
-/** @deprecated Use ZoctraCard */
-export const XprosCard = ZoctraCard;
+export const XprosCard = PeckCard;

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ZoctraCard } from "./xpros-card";
+import { PeckCard } from "./xpros-card";
 import { WireGlobe } from "./wire-globe";
 
 export function ExpertsSection() {
@@ -66,10 +66,10 @@ export function ExpertsSection() {
         <div className="relative mt-10 grid items-center gap-8 lg:mt-6 lg:grid-cols-[0.9fr_1.2fr_0.9fr]">
           <div className="relative mx-auto h-[220px] w-full max-w-[280px]">
             <div className="absolute left-0 top-4 -rotate-8">
-              <ZoctraCard tone="black" compact showMeta={false} />
+              <PeckCard tone="black" compact showMeta={false} />
             </div>
             <div className="absolute left-10 top-14 rotate-6">
-              <ZoctraCard compact showMeta={false} />
+              <PeckCard compact showMeta={false} />
             </div>
           </div>
 

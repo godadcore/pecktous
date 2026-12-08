@@ -2,8 +2,8 @@ import Link from "next/link";
 import { AuthShell } from "@/components/site/auth-shell";
 
 export const metadata = {
-  title: "Log in — Zoctra",
-  description: "Sign in to your Zoctra account.",
+  title: "Log in — Pecktous",
+  description: "Sign in to your Pecktous account.",
 };
 
 export default function LoginPage() {
@@ -11,7 +11,7 @@ export default function LoginPage() {
     <main className="flex-1">
       <AuthShell
         title="Welcome back"
-        subtitle="Log in to move money, check balances, and manage your Zoctra cards."
+        subtitle="Log in to move money, check balances, and manage your Pecktous cards."
         footer={
           <>
             New here?{" "}

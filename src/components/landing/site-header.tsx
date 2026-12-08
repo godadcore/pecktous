@@ -4,7 +4,7 @@ import Link from "next/link";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { UserIcon } from "@hugeicons/core-free-icons";
 import { motion } from "framer-motion";
-import { ZoctraLogo } from "./zoctra-logo";
+import { PecktousLogo } from "./pecktous-logo";
 
 const links = [
   { label: "Home", href: "/" },
@@ -23,10 +23,10 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-[68px] w-full max-w-[1280px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-8">
-          <Link href="/" className="flex items-center gap-2" aria-label="Zoctra home">
-            <ZoctraLogo className="size-7" />
+          <Link href="/" className="flex items-center gap-2" aria-label="Pecktous home">
+            <PecktousLogo className="size-7" />
             <span className="font-display text-sm font-semibold tracking-tight text-forest-deep">
-              Zoctra
+              Pecktous
             </span>
           </Link>
           <nav className="hidden items-center gap-5 md:flex">

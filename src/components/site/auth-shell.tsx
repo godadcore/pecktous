@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ZoctraLogo } from "@/components/landing/zoctra-logo";
+import { PecktousLogo } from "@/components/landing/pecktous-logo";
 
 export function AuthShell({
   title,
@@ -19,10 +19,10 @@ export function AuthShell({
 
       <div className="relative w-full max-w-md rounded-[28px] bg-white p-7 shadow-[0_30px_80px_rgba(27,67,50,0.12)] ring-1 ring-forest/10 sm:p-9">
         <div className="mb-8 flex items-center gap-3">
-          <ZoctraLogo className="size-8" />
+          <PecktousLogo className="size-8" />
           <div>
             <p className="font-display text-lg font-semibold text-forest-deep">
-              Zoctra
+              Pecktous
             </p>
             <p className="text-xs text-mute">Money that moves with you</p>
           </div>
