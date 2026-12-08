@@ -9,10 +9,10 @@ export function CustomCursor() {
   const [hovering, setHovering] = useState(false);
   const x = useMotionValue(-100);
   const y = useMotionValue(-100);
-  const springX = useSpring(x, { stiffness: 380, damping: 28, mass: 0.4 });
-  const springY = useSpring(y, { stiffness: 380, damping: 28, mass: 0.4 });
-  const ringX = useSpring(x, { stiffness: 180, damping: 22, mass: 0.55 });
-  const ringY = useSpring(y, { stiffness: 180, damping: 22, mass: 0.55 });
+  const springX = useSpring(x, { stiffness: 420, damping: 30, mass: 0.35 });
+  const springY = useSpring(y, { stiffness: 420, damping: 30, mass: 0.35 });
+  const ringX = useSpring(x, { stiffness: 200, damping: 24, mass: 0.5 });
+  const ringY = useSpring(y, { stiffness: 200, damping: 24, mass: 0.5 });
 
   useEffect(() => {
     const fine = window.matchMedia("(pointer: fine)").matches;
@@ -30,7 +30,9 @@ export function CustomCursor() {
     const over = (event: MouseEvent) => {
       const target = event.target as HTMLElement | null;
       const interactive = Boolean(
-        target?.closest("a, button, input, textarea, select, label, [role='button']"),
+        target?.closest(
+          "a, button, input, textarea, select, label, [role='button']",
+        ),
       );
       setHovering(interactive);
     };
@@ -55,7 +57,7 @@ export function CustomCursor() {
     <>
       <motion.div
         aria-hidden
-        className="pointer-events-none fixed top-0 left-0 z-[9999] mix-blend-difference"
+        className="pointer-events-none fixed top-0 left-0 z-[9999]"
         style={{
           x: springX,
           y: springY,
@@ -64,10 +66,11 @@ export function CustomCursor() {
         }}
       >
         <div
-          className="rounded-full bg-white transition-all duration-200"
+          className="rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(27,67,50,0.35),0_8px_20px_rgba(27,67,50,0.25)] transition-all duration-200"
           style={{
-            width: pressed ? 10 : hovering ? 8 : 6,
-            height: pressed ? 10 : hovering ? 8 : 6,
+            width: pressed ? 12 : hovering ? 11 : 9,
+            height: pressed ? 12 : hovering ? 11 : 9,
+            background: hovering ? "#c9b1ff" : "#2f6b4f",
           }}
         />
       </motion.div>
@@ -82,16 +85,14 @@ export function CustomCursor() {
         }}
       >
         <div
-          className="rounded-full border transition-all duration-300"
+          className="rounded-full border-2 shadow-[0_8px_24px_rgba(27,67,50,0.18)] transition-all duration-300"
           style={{
-            width: pressed ? 28 : hovering ? 54 : 36,
-            height: pressed ? 28 : hovering ? 54 : 36,
-            borderColor: hovering
-              ? "rgba(201, 177, 255, 0.95)"
-              : "rgba(47, 107, 79, 0.75)",
+            width: pressed ? 34 : hovering ? 58 : 42,
+            height: pressed ? 34 : hovering ? 58 : 42,
+            borderColor: hovering ? "#c9b1ff" : "#1b4332",
             background: hovering
-              ? "rgba(201, 177, 255, 0.18)"
-              : "rgba(47, 107, 79, 0.08)",
+              ? "rgba(201, 177, 255, 0.22)"
+              : "rgba(255, 255, 255, 0.35)",
           }}
         />
       </motion.div>
