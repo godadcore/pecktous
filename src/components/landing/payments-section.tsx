@@ -20,27 +20,26 @@ export function PaymentsSection() {
           transition={{ duration: 0.7 }}
           className="relative pl-6"
         >
-          <span className="absolute bottom-20 left-0 top-2 w-px bg-black/20" />
-          <h2 className="font-display text-[clamp(2.2rem,4.5vw,3.7rem)] font-medium leading-[1.02] tracking-[-0.03em] text-pros-ink">
-            Make
+          <span className="absolute bottom-20 left-0 top-2 w-px bg-forest/25" />
+          <h2 className="font-display text-[clamp(2.2rem,4.5vw,3.7rem)] font-medium leading-[1.02] tracking-[-0.03em] text-ink">
+            Pay
             <br />
-            payments
+            anywhere
             <br />
-            the easy
+            without
             <br />
-            way
+            the noise
           </h2>
-          <p className="mt-6 max-w-md text-[13px] leading-6 text-pros-mute">
-            Your one-stop solution for all your banking needs. Managing your
-            finances has never been easier. Whether you want to check your
-            account balance, transfer funds, pay bills, or access a wide range
-            of banking services.
+          <p className="mt-6 max-w-md text-[13px] leading-6 text-mute">
+            Zoctra keeps everyday spending light — balances, transfers, and bill
+            pay live in one place so you stop hopping between apps just to move
+            money.
           </p>
-          <div className="mt-10 flex items-center gap-8 text-pros-ink">
+          <div className="mt-10 flex items-center gap-8 text-ink">
             <button
               type="button"
               aria-label="Previous slide"
-              className="text-black/25 transition hover:text-black"
+              className="text-forest/30 transition hover:text-forest-deep"
             >
               <HugeiconsIcon icon={ArrowLeft01Icon} size={34} strokeWidth={1.4} />
             </button>
@@ -64,24 +63,23 @@ export function PaymentsSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.35 }}
             transition={{ duration: 0.75 }}
-            className="relative w-[min(100%,360px)] rounded-[34px] bg-pros-lime p-5"
+            className="relative w-[min(100%,360px)] rounded-[34px] bg-lilac p-5"
           >
-            <div className="relative mx-auto aspect-[3/4] w-[78%] overflow-hidden rounded-[22px] bg-[#dfe8df]">
+            <div className="relative mx-auto aspect-[3/4] w-[78%] overflow-hidden rounded-[22px] bg-lilac-soft">
               <Image
                 src="/images/payments-portrait.jpg"
-                alt="Person using PROS for everyday payments"
+                alt="Person paying with Zoctra"
                 fill
+                sizes="280px"
                 className="object-cover"
               />
               <div className="plastic-sheen absolute inset-0 mix-blend-soft-light" />
-              <div className="absolute inset-y-0 left-0 w-[10%] bg-gradient-to-r from-white/35 to-transparent" />
-              <div className="absolute inset-y-0 right-0 w-[10%] bg-gradient-to-l from-white/35 to-transparent" />
             </div>
 
             <motion.div
               animate={{ rotate: [0, 8, -5, 0] }}
               transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute right-3 top-8 grid size-[4.25rem] place-items-center bg-white shadow-[0_10px_30px_rgba(0,0,0,0.12)]"
+              className="absolute right-3 top-8 grid size-[4.25rem] place-items-center bg-white text-forest-deep shadow-[0_10px_30px_rgba(0,0,0,0.12)]"
               style={{
                 clipPath:
                   "polygon(50% 0%, 61% 14%, 78% 10%, 86% 26%, 100% 35%, 90% 50%, 100% 65%, 86% 74%, 78% 90%, 61% 86%, 50% 100%, 39% 86%, 22% 90%, 14% 74%, 0% 65%, 10% 50%, 0% 35%, 14% 26%, 22% 10%, 39% 14%)",
@@ -95,11 +93,11 @@ export function PaymentsSection() {
             </motion.div>
 
             <div className="absolute bottom-10 left-8 flex flex-col gap-2">
-              <span className="inline-flex w-fit rounded-full bg-white px-3.5 py-1.5 text-xs font-medium text-pros-ink shadow-sm">
-                Online payments
+              <span className="inline-flex w-fit rounded-full bg-white px-3.5 py-1.5 text-xs font-medium text-ink shadow-sm">
+                Instant transfers
               </span>
-              <span className="inline-flex w-fit rounded-full bg-white px-3.5 py-1.5 text-xs font-medium text-pros-ink shadow-sm">
-                Spend bonuses, not money
+              <span className="inline-flex w-fit rounded-full bg-white px-3.5 py-1.5 text-xs font-medium text-ink shadow-sm">
+                Spend rewards, not stress
               </span>
             </div>
           </motion.div>
@@ -114,13 +112,14 @@ export function PaymentsSection() {
             <div className="relative aspect-[3/4]">
               <Image
                 src="/images/cafe-payment.jpg"
-                alt="Card payment at a cafe"
+                alt="Cafe payment with Zoctra"
                 fill
+                sizes="260px"
                 className="object-cover"
               />
             </div>
-            <div className="absolute left-3 top-3 rounded-xl bg-white px-3 py-2 text-[11px] font-medium text-pros-ink shadow-sm">
-              Cashback on every purchase
+            <div className="absolute left-3 top-3 rounded-xl bg-white px-3 py-2 text-[11px] font-medium text-ink shadow-sm">
+              Cashback on every tap
             </div>
           </motion.div>
         </div>

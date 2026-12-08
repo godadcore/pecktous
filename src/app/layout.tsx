@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Manrope, Outfit } from "next/font/google";
+import { CustomCursor } from "@/components/site/custom-cursor";
+import { SiteFooter } from "@/components/landing/site-footer";
+import { SiteHeader } from "@/components/landing/site-header";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -18,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PROS — Smart financial service",
+  title: "Zoctra — Banking built for calm money",
   description:
-    "Animated fintech landing page for PROS: open a card, make payments the easy way, and bank with convenience, security, trust, and reliability.",
+    "Zoctra is a modern fintech home for cards, payments, and everyday money — forest green clarity with pastel purple energy.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,8 +32,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${manrope.variable} ${outfit.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
-        {children}
+      <body className="flex min-h-full flex-col bg-background text-foreground">
+        <CustomCursor />
+        <SiteHeader />
+        <div className="flex flex-1 flex-col">{children}</div>
+        <SiteFooter />
       </body>
     </html>
   );

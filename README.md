@@ -1,17 +1,21 @@
-# PROS — Smart financial service
+# Zect — Zoctra fintech landing
 
-Animated fintech landing page rebuilt from a Pinterest motion design reference (lime + sky-blue neobank aesthetic).
+Animated marketing site for **Zoctra**, a calm modern banking brand.
 
-## What’s included
+## Brand
 
-- Sticky nav with clover mark logo
-- Sky-blue hero with floating pills, XPROS card, and animated chevrons
-- Payments section with lime media panel and cashback lifestyle card
-- Experts-in-banking grid with wireframe globes and stacked cards
-- Lime app CTA with dual phone mockups and product list
-- Marquee / social footer bars
-- Motion via Framer Motion + CSS floats
-- Icons via Hugeicons
+- Name: Zoctra
+- Palette: forest green + pastel purple
+- Custom cursor, Hugeicons, Framer Motion
+
+## Pages
+
+- `/` — landing
+- `/about` — about Zoctra
+- `/products` — card products
+- `/pricing` — plans
+- `/login` — log in
+- `/signup` — create account
 
 ## Run locally
 
@@ -20,8 +24,8 @@ npm install
 npm run dev
 ```
 
-Open the printed local URL (dev server binds to `127.0.0.1:3457`).
+Dev server: `127.0.0.1:3457`
 
 ## Stack
 
-Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui primitives, Framer Motion, Hugeicons.
+Next.js, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, Hugeicons.

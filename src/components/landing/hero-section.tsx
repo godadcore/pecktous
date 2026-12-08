@@ -1,23 +1,24 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { CreditCardIcon } from "@hugeicons/core-free-icons";
-import { XprosCard } from "./xpros-card";
+import { ZoctraCard } from "./xpros-card";
 
 export function HeroSection() {
   return (
-    <section id="top" className="relative bg-pros-mist px-3 pb-0 pt-4 sm:px-5 lg:px-6">
+    <section id="top" className="relative bg-mist px-3 pb-0 pt-4 sm:px-5 lg:px-6">
       <div className="mx-auto max-w-[1280px]">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[32px] bg-[#9bb2bd] px-6 pb-24 pt-8 sm:px-10 sm:pt-10 lg:min-h-[480px] lg:overflow-visible lg:px-14 lg:pb-28 lg:pt-12"
+          className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-forest via-[#356f55] to-forest-deep px-6 pb-24 pt-8 sm:px-10 sm:pt-10 lg:min-h-[480px] lg:overflow-visible lg:px-14 lg:pb-28 lg:pt-12"
         >
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_72%_30%,rgba(255,255,255,0.22),transparent_38%)]" />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#c3b2aa]/55 to-transparent" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_72%_30%,rgba(201,177,255,0.28),transparent_38%)]" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-sand/50 to-transparent" />
 
           <div className="relative z-10 grid items-center gap-8 lg:grid-cols-[0.95fr_1.05fr]">
             <div className="max-w-[34rem]">
@@ -25,22 +26,22 @@ export function HeroSection() {
                 <span>01</span>
                 <span className="tracking-[0.42em]">••••••••</span>
               </div>
-              <p className="mb-5 max-w-[220px] text-[12px] leading-5 text-white/70">
-                Send, receive and pay your all financial needs with your
-                convenient card.
+              <p className="mb-5 max-w-[240px] text-[12px] leading-5 text-white/75">
+                Move money, pay people, and keep every balance clear with one
+                Zoctra card.
               </p>
               <h1 className="font-display text-[clamp(2.1rem,4.6vw,3.6rem)] font-semibold leading-[0.96] tracking-[-0.04em] text-white">
-                Smart
+                Banking
                 <br />
-                financial
+                built for
                 <br />
-                service
+                calm money
               </h1>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <a
-                  href="#app"
-                  className="chevron-pulse inline-flex items-center gap-3 rounded-full bg-pros-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-black"
+                <Link
+                  href="/signup"
+                  className="chevron-pulse inline-flex items-center gap-3 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-black"
                 >
                   Open a card
                   <span className="flex items-center gap-[1px] text-[11px] tracking-[0.2em]">
@@ -48,9 +49,9 @@ export function HeroSection() {
                     <span>&gt;</span>
                     <span>&gt;</span>
                   </span>
-                </a>
-                <p className="max-w-[170px] text-[11px] leading-4 text-white/65">
-                  Banking solution that works for you in easy way.
+                </Link>
+                <p className="max-w-[180px] text-[11px] leading-4 text-lilac-soft/90">
+                  A quieter way to spend, save, and stay in control.
                 </p>
               </div>
             </div>
@@ -60,18 +61,18 @@ export function HeroSection() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3, duration: 0.7 }}
-                className="absolute right-[28%] top-8 h-[210px] w-[220px] border border-white/85 sm:right-[30%] sm:h-[240px] sm:w-[250px]"
+                className="absolute right-[28%] top-8 h-[210px] w-[220px] border border-lilac/80 sm:right-[30%] sm:h-[240px] sm:w-[250px]"
               >
-                <span className="absolute -left-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
-                <span className="absolute -right-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
-                <span className="absolute -bottom-[3px] -left-[3px] size-[6px] rounded-full bg-white" />
-                <span className="absolute -bottom-[3px] -right-[3px] size-[6px] rounded-full bg-white" />
-                <span className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-white/35" />
-                <span className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-white/35" />
-                <p className="absolute bottom-5 left-5 text-[10px] font-semibold uppercase leading-[1.15] tracking-[0.18em] text-white/90">
-                  Easy
+                <span className="absolute -left-[3px] -top-[3px] size-[6px] rounded-full bg-lilac" />
+                <span className="absolute -right-[3px] -top-[3px] size-[6px] rounded-full bg-lilac" />
+                <span className="absolute -bottom-[3px] -left-[3px] size-[6px] rounded-full bg-lilac" />
+                <span className="absolute -bottom-[3px] -right-[3px] size-[6px] rounded-full bg-lilac" />
+                <span className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-lilac/40" />
+                <span className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-lilac/40" />
+                <p className="absolute bottom-5 left-5 text-[10px] font-semibold uppercase leading-[1.15] tracking-[0.18em] text-lilac-soft">
+                  Simple
                   <br />
-                  Protected
+                  Shielded
                   <br />
                   Flexible
                 </p>
@@ -84,7 +85,7 @@ export function HeroSection() {
                 className="absolute -right-16 top-20 sm:-right-20 sm:top-24 lg:-right-24"
               >
                 <div className="float-med">
-                  <XprosCard
+                  <ZoctraCard
                     className="shadow-[0_28px_70px_rgba(0,0,0,0.28)]"
                     showMeta={false}
                   />
@@ -92,31 +93,37 @@ export function HeroSection() {
               </motion.div>
 
               <div className="absolute bottom-3 right-16 flex gap-2">
-                <span className="size-2 rounded-full bg-white" />
-                <span className="size-2 rounded-full border border-white/80" />
+                <span className="size-2 rounded-full bg-lilac" />
+                <span className="size-2 rounded-full border border-lilac/80" />
               </div>
             </div>
           </div>
         </motion.div>
 
-        <div className="relative z-20 -mt-14 overflow-hidden rounded-b-[28px] bg-[linear-gradient(180deg,#d9cfc8_0%,#e8dbd5_55%,#efe6e1_100%)] px-4 pb-5 pt-8 sm:-mt-16 sm:px-8">
+        <div className="relative z-20 -mt-14 overflow-hidden rounded-b-[28px] bg-[linear-gradient(180deg,#d9d1e8_0%,#e7dfd8_55%,#efe8e2_100%)] px-4 pb-5 pt-8 sm:-mt-16 sm:px-8">
           <div className="flex items-end gap-3 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <motion.div
               initial={{ y: 36, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.55, duration: 0.65 }}
-              className="float-slow relative h-[7.25rem] w-[7.25rem] shrink-0 overflow-hidden rounded-[22px] bg-[#6a6763]"
+              className="float-slow relative h-[7.25rem] w-[7.25rem] shrink-0 overflow-hidden rounded-[22px] bg-[#5d675f]"
             >
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#9a9690,transparent_55%),repeating-linear-gradient(115deg,rgba(255,255,255,0.08)_0_2px,transparent_2px_8px)]" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#9aa89d,transparent_55%),repeating-linear-gradient(115deg,rgba(255,255,255,0.08)_0_2px,transparent_2px_8px)]" />
             </motion.div>
 
             <motion.div
               initial={{ y: 42, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.62, duration: 0.65 }}
-              className="float-med relative h-32 w-36 shrink-0 overflow-hidden rounded-[24px] bg-[#d85f5f]"
+              className="float-med relative h-32 w-36 shrink-0 overflow-hidden rounded-[24px]"
             >
-              <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_70%_30%,#fff,transparent_45%)]" />
+              <Image
+                src="/images/zoctra-tile-purple.jpg"
+                alt=""
+                fill
+                sizes="144px"
+                className="object-cover"
+              />
               <Image
                 src="/images/avatar-1.jpg"
                 alt=""
@@ -130,7 +137,7 @@ export function HeroSection() {
               initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.7, duration: 0.65 }}
-              className="float-fast grid h-[7.25rem] w-[7.25rem] shrink-0 place-items-center rounded-[22px] bg-pros-lime text-pros-ink"
+              className="float-fast grid h-[7.25rem] w-[7.25rem] shrink-0 place-items-center rounded-[22px] bg-lilac text-forest-deep"
             >
               <HugeiconsIcon icon={CreditCardIcon} size={34} strokeWidth={1.6} />
             </motion.div>
@@ -139,7 +146,7 @@ export function HeroSection() {
               initial={{ y: 34, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.78, duration: 0.6 }}
-              className="float-med flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
+              className="float-med flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
             >
               <Image
                 src="/images/avatar-1.jpg"
@@ -148,26 +155,26 @@ export function HeroSection() {
                 height={28}
                 className="size-7 rounded-full object-cover"
               />
-              Profitable deposits
+              High-yield pockets
             </motion.div>
 
             <motion.div
               initial={{ y: 34, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.86, duration: 0.6 }}
-              className="float-slow flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
+              className="float-slow flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
             >
-              <span className="grid size-7 place-items-center rounded-full bg-pros-ink text-white">
+              <span className="grid size-7 place-items-center rounded-full bg-forest-deep text-white">
                 <HugeiconsIcon icon={CreditCardIcon} size={13} strokeWidth={1.8} />
               </span>
-              No commission
+              Zero hidden fees
             </motion.div>
 
             <motion.div
               initial={{ y: 34, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.94, duration: 0.6 }}
-              className="float-fast flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
+              className="float-fast flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
             >
               <Image
                 src="/images/avatar-2.jpg"
@@ -176,16 +183,23 @@ export function HeroSection() {
                 height={28}
                 className="size-7 rounded-full object-cover"
               />
-              Good cashback
+              Real cashback
             </motion.div>
 
             <motion.div
               initial={{ y: 38, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 1.02, duration: 0.65 }}
-              className="float-slow h-[7.25rem] w-36 shrink-0 overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_30%_20%,#e4eef2,#7ea0ad_72%)]"
+              className="float-slow relative h-[7.25rem] w-36 shrink-0 overflow-hidden rounded-[22px]"
             >
-              <div className="h-full w-full bg-[linear-gradient(135deg,transparent_28%,rgba(255,255,255,0.4)_48%,transparent_68%)]" />
+              <Image
+                src="/images/zoctra-tile-purple.jpg"
+                alt=""
+                fill
+                sizes="144px"
+                className="object-cover opacity-90"
+              />
+              <div className="absolute inset-0 bg-[linear-gradient(135deg,transparent_28%,rgba(255,255,255,0.35)_48%,transparent_68%)]" />
             </motion.div>
           </div>
         </div>

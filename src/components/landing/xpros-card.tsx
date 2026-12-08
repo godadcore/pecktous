@@ -1,34 +1,37 @@
 import { cn } from "@/lib/utils";
 import { WireGlobe } from "./wire-globe";
 
-type XprosCardProps = {
+type ZoctraCardProps = {
   className?: string;
-  tone?: "lime" | "black";
+  tone?: "lilac" | "forest" | "black";
   compact?: boolean;
   showMeta?: boolean;
 };
 
-export function XprosCard({
+export function ZoctraCard({
   className,
-  tone = "lime",
+  tone = "lilac",
   compact = false,
   showMeta = true,
-}: XprosCardProps) {
-  const isLime = tone === "lime";
+}: ZoctraCardProps) {
+  const isLilac = tone === "lilac";
+  const isForest = tone === "forest";
 
   return (
     <div
       className={cn(
         "relative overflow-hidden rounded-[1.1rem]",
         compact ? "h-[132px] w-[220px]" : "h-[230px] w-[370px]",
-        isLime ? "bg-pros-lime text-pros-ink" : "bg-pros-ink text-white",
+        isLilac && "bg-lilac text-ink",
+        isForest && "bg-forest text-white",
+        tone === "black" && "bg-ink text-white",
         className,
       )}
     >
       <div
         className={cn(
           "absolute inset-0 opacity-30",
-          isLime
+          isLilac || isForest
             ? "bg-[radial-gradient(circle_at_15%_20%,rgba(255,255,255,0.7),transparent_40%)]"
             : "bg-[radial-gradient(circle_at_15%_20%,rgba(255,255,255,0.18),transparent_40%)]",
         )}
@@ -42,13 +45,13 @@ export function XprosCard({
               compact ? "text-lg" : "text-[1.55rem]",
             )}
           >
-            XPROS
+            ZOCTRA
           </p>
           {showMeta ? (
             <div
               className={cn(
                 "mt-1 size-5",
-                isLime ? "text-pros-ink/70" : "text-white/70",
+                isLilac ? "text-ink/70" : "text-white/70",
               )}
               aria-hidden
             >
@@ -65,8 +68,6 @@ export function XprosCard({
                   strokeWidth="1.5"
                   strokeLinecap="round"
                 />
-                <circle cx="9" cy="9.2" r="1.1" fill="currentColor" />
-                <circle cx="15" cy="9.2" r="1.1" fill="currentColor" />
               </svg>
             </div>
           ) : null}
@@ -77,7 +78,7 @@ export function XprosCard({
             className={cn(
               "rounded-[6px]",
               compact ? "h-7 w-10" : "h-9 w-12",
-              isLime
+              isLilac
                 ? "bg-gradient-to-br from-[#f7f3ea] via-[#d2c7b2] to-[#8d8374]"
                 : "bg-gradient-to-br from-[#d8d3c8] via-[#9a9183] to-[#5a544b]",
             )}
@@ -86,7 +87,7 @@ export function XprosCard({
             className={cn(
               "shrink-0",
               compact ? "size-14" : "size-[5.5rem]",
-              isLime ? "text-pros-ink" : "text-white",
+              isLilac ? "text-ink" : "text-white",
             )}
           >
             <WireGlobe />
@@ -96,3 +97,6 @@ export function XprosCard({
     </div>
   );
 }
+
+/** @deprecated Use ZoctraCard */
+export const XprosCard = ZoctraCard;

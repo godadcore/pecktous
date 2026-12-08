@@ -7,14 +7,16 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-pros-lime: var(--pros-lime);
-  --color-pros-lime-soft: var(--pros-lime-soft);
-  --color-pros-sky: var(--pros-sky);
-  --color-pros-sky-deep: var(--pros-sky-deep);
-  --color-pros-sand: var(--pros-sand);
-  --color-pros-mist: var(--pros-mist);
-  --color-pros-ink: var(--pros-ink);
-  --color-pros-mute: var(--pros-mute);
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-forest-soft: var(--forest-soft);
+  --color-lilac: var(--lilac);
+  --color-lilac-soft: var(--lilac-soft);
+  --color-lilac-deep: var(--lilac-deep);
+  --color-sand: var(--sand);
+  --color-mist: var(--mist);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
   --font-sans: var(--font-manrope);
   --font-display: var(--font-outfit);
   --font-mono: var(--font-geist-mono);
@@ -58,32 +60,34 @@
 }
 
 :root {
-  --pros-lime: #d4ec70;
-  --pros-lime-soft: #dbf4ac;
-  --pros-sky: #9bb5bf;
-  --pros-sky-deep: #8aa6b1;
-  --pros-sand: #e8dbd5;
-  --pros-mist: #f3f2f5;
-  --pros-ink: #0b0b0b;
-  --pros-mute: #6b7280;
-  --background: #fffffc;
-  --foreground: #0b0b0b;
-  --card: #fffffc;
-  --card-foreground: #0b0b0b;
-  --popover: #fffffc;
-  --popover-foreground: #0b0b0b;
-  --primary: #0b0b0b;
-  --primary-foreground: #fffffc;
-  --secondary: #f3f2f5;
-  --secondary-foreground: #0b0b0b;
-  --muted: #f3f2f5;
-  --muted-foreground: #6b7280;
-  --accent: #d4ec70;
-  --accent-foreground: #0b0b0b;
+  --forest: #2f6b4f;
+  --forest-deep: #1b4332;
+  --forest-soft: #74a892;
+  --lilac: #c9b1ff;
+  --lilac-soft: #ebe3ff;
+  --lilac-deep: #9b7fe0;
+  --sand: #e7dfd8;
+  --mist: #f4f1f7;
+  --ink: #121714;
+  --mute: #66736c;
+  --background: #fcfbfa;
+  --foreground: #121714;
+  --card: #fcfbfa;
+  --card-foreground: #121714;
+  --popover: #fcfbfa;
+  --popover-foreground: #121714;
+  --primary: #1b4332;
+  --primary-foreground: #fcfbfa;
+  --secondary: #ebe3ff;
+  --secondary-foreground: #1b4332;
+  --muted: #f4f1f7;
+  --muted-foreground: #66736c;
+  --accent: #c9b1ff;
+  --accent-foreground: #121714;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: #e8e6ea;
-  --input: #e8e6ea;
-  --ring: #0b0b0b;
+  --border: #e5e0ea;
+  --input: #e5e0ea;
+  --ring: #1b4332;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -113,22 +117,20 @@
     @apply bg-background text-foreground font-sans antialiased;
   }
 
+  body.has-custom-cursor,
+  body.has-custom-cursor * {
+    cursor: none !important;
+  }
+
   ::selection {
-    background: color-mix(in oklab, var(--pros-lime) 70%, white);
-    color: var(--pros-ink);
+    background: color-mix(in oklab, var(--lilac) 70%, white);
+    color: var(--ink);
   }
 }
 
 @layer utilities {
   .font-display {
     font-family: var(--font-outfit), var(--font-manrope), sans-serif;
-  }
-
-  .pros-grid {
-    background-image:
-      linear-gradient(to right, rgba(15, 15, 15, 0.07) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(15, 15, 15, 0.07) 1px, transparent 1px);
-    background-size: min(20vw, 220px) min(20vw, 220px);
   }
 
   .plastic-sheen {
@@ -166,10 +168,6 @@
     animation: floatY 3.4s ease-in-out infinite;
   }
 
-  .spin-slow {
-    animation: spinY 18s linear infinite;
-  }
-
   .chevron-pulse span {
     animation: chevron 1.2s ease-in-out infinite;
   }
@@ -202,15 +200,6 @@
   }
 }
 
-@keyframes spinY {
-  from {
-    transform: rotateY(0deg);
-  }
-  to {
-    transform: rotateY(360deg);
-  }
-}
-
 @keyframes chevron {
   0%,
   100% {
@@ -228,8 +217,12 @@
   .float-slow,
   .float-med,
   .float-fast,
-  .spin-slow,
   .chevron-pulse span {
     animation: none !important;
+  }
+
+  body.has-custom-cursor,
+  body.has-custom-cursor * {
+    cursor: auto !important;
   }
 }
