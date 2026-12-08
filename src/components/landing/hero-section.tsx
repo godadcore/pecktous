@@ -12,7 +12,7 @@ export function HeroSection() {
     <section id="top" className="relative overflow-x-clip bg-mist px-3 pb-0 pt-3 sm:px-5 sm:pt-4 lg:px-6">
       <div className="mx-auto max-w-[1280px]">
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
           className="relative overflow-hidden rounded-[24px] bg-gradient-to-br from-forest via-[#356f55] to-forest-deep px-5 pb-20 pt-7 sm:rounded-[32px] sm:px-10 sm:pt-10 lg:min-h-[480px] lg:overflow-visible lg:px-14 lg:pb-28 lg:pt-12"
@@ -58,7 +58,7 @@ export function HeroSection() {
 
             <div className="relative mx-auto h-[220px] w-full max-w-[420px] sm:h-[300px] sm:max-w-[560px] lg:h-[360px]">
               <motion.div
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3, duration: 0.7 }}
                 className="absolute right-[18%] top-4 h-[160px] w-[170px] border border-lilac/80 sm:right-[28%] sm:top-8 sm:h-[240px] sm:w-[250px]"
@@ -79,7 +79,7 @@ export function HeroSection() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, x: 60, rotate: 28 }}
+                initial={false}
                 animate={{ opacity: 1, x: 0, rotate: -18 }}
                 transition={{ delay: 0.4, duration: 1, ease: [0.16, 1, 0.3, 1] }}
                 className="absolute right-0 top-10 sm:-right-6 sm:top-20 lg:-right-16 lg:top-24"
@@ -103,7 +103,7 @@ export function HeroSection() {
         <div className="relative z-20 -mt-12 overflow-hidden rounded-b-[24px] bg-[linear-gradient(180deg,#d9d1e8_0%,#e7dfd8_55%,#efe8e2_100%)] px-3 pb-4 pt-7 sm:-mt-16 sm:rounded-b-[28px] sm:px-8 sm:pb-5 sm:pt-8">
           <div className="flex items-end gap-3 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <motion.div
-              initial={{ y: 36, opacity: 0 }}
+              initial={false}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.55, duration: 0.65 }}
               className="float-slow relative h-24 w-24 shrink-0 overflow-hidden rounded-[20px] bg-[#5d675f] sm:h-[7.25rem] sm:w-[7.25rem] sm:rounded-[22px]"
@@ -112,7 +112,7 @@ export function HeroSection() {
             </motion.div>
 
             <motion.div
-              initial={{ y: 42, opacity: 0 }}
+              initial={false}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.62, duration: 0.65 }}
               className="float-med relative h-28 w-32 shrink-0 overflow-hidden rounded-[22px] sm:h-32 sm:w-36 sm:rounded-[24px]"
@@ -134,7 +134,7 @@ export function HeroSection() {
             </motion.div>
 
             <motion.div
-              initial={{ y: 40, opacity: 0 }}
+              initial={false}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.7, duration: 0.65 }}
               className="float-fast grid h-24 w-24 shrink-0 place-items-center rounded-[20px] bg-lilac text-forest-deep sm:h-[7.25rem] sm:w-[7.25rem] sm:rounded-[22px]"
@@ -149,7 +149,7 @@ export function HeroSection() {
             ].map((pill, index) => (
               <motion.div
                 key={pill.label}
-                initial={{ y: 34, opacity: 0 }}
+                initial={false}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ delay: 0.78 + index * 0.08, duration: 0.6 }}
                 className="float-med flex h-11 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[11px] font-medium text-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)] sm:h-12 sm:text-[12px]"
@@ -176,7 +176,7 @@ export function HeroSection() {
             ))}
 
             <motion.div
-              initial={{ y: 38, opacity: 0 }}
+              initial={false}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 1.02, duration: 0.65 }}
               className="float-slow relative h-24 w-32 shrink-0 overflow-hidden rounded-[20px] sm:h-[7.25rem] sm:w-36 sm:rounded-[22px]"

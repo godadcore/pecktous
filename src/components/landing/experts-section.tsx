@@ -23,7 +23,7 @@ export function ExpertsSection() {
       <div className="relative mx-auto max-w-[1280px]">
         <div className="grid gap-6 sm:gap-8 lg:grid-cols-12">
           <motion.p
-            initial={{ opacity: 0, y: 12 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="max-w-md text-[13px] leading-6 text-mute lg:col-span-3 lg:max-w-[240px]"
@@ -34,7 +34,7 @@ export function ExpertsSection() {
 
           <div className="relative flex min-h-[72px] items-center justify-start gap-4 sm:min-h-[120px] sm:justify-center lg:col-span-6">
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={false}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               className="font-display text-5xl font-semibold text-forest-deep sm:text-6xl"
@@ -75,7 +75,7 @@ export function ExpertsSection() {
           </div>
 
           <motion.h2
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.75 }}

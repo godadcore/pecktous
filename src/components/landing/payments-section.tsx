@@ -17,7 +17,7 @@ export function PaymentsSection() {
     >
       <div className="mx-auto grid max-w-[1280px] items-center gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.35 }}
           transition={{ duration: 0.7 }}
@@ -62,7 +62,7 @@ export function PaymentsSection() {
 
         <div className="relative flex flex-col items-center gap-4 sm:flex-row sm:items-end sm:justify-start lg:gap-6">
           <motion.div
-            initial={{ opacity: 0, x: -18 }}
+            initial={false}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.75 }}
@@ -106,7 +106,7 @@ export function PaymentsSection() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 28 }}
+            initial={false}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.08 }}

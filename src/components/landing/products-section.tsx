@@ -23,7 +23,7 @@ export function ProductsSection() {
       <div className="mx-auto max-w-[1280px]">
         <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr] lg:items-end lg:gap-8">
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
@@ -36,7 +36,7 @@ export function ProductsSection() {
             </h2>
           </motion.div>
           <motion.p
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.08 }}
@@ -56,7 +56,7 @@ export function ProductsSection() {
             {products.map((product, index) => (
               <motion.div
                 key={product.code}
-                initial={{ opacity: 0, y: 8 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05, duration: 0.45 }}
@@ -82,7 +82,7 @@ export function ProductsSection() {
           </div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.85 }}
+            initial={false}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             className="pointer-events-none absolute -right-1 bottom-0 text-forest-deep sm:right-8"

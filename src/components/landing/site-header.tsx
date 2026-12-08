@@ -23,7 +23,7 @@ export function SiteHeader() {
 
   return (
     <motion.header
-      initial={{ y: -24, opacity: 0 }}
+      initial={false}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       className="sticky top-0 z-50 border-b border-forest/10 bg-mist/95 backdrop-blur-md"
