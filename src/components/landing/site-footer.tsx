@@ -9,10 +9,15 @@ import {
 import { Marquee } from "./marquee";
 
 const social = [
-  { label: "Articles", href: "/about", icon: File01Icon },
+  {
+    label: "Articles",
+    href: "https://www.getbndlabs.com/",
+    icon: File01Icon,
+    external: true,
+  },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/bodundeemmanuel",
     icon: Linkedin01Icon,
     external: true,
   },
@@ -24,7 +29,7 @@ const social = [
   },
   {
     label: "Twitter",
-    href: "https://twitter.com/",
+    href: "https://x.com/Bndlabs",
     icon: NewTwitterIcon,
     external: true,
   },
@@ -35,7 +40,7 @@ export function SiteFooter() {
     <footer className="bg-white">
       <Marquee />
       <div className="border-b border-forest/10">
-        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-x-5 gap-y-3 px-4 py-4 text-[13px] font-medium text-ink sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-x-4 gap-y-3 px-4 py-4 text-[13px] font-medium text-ink sm:gap-x-5 sm:px-6 lg:px-8">
           {social.map((item, index) => {
             const content = (
               <span className="inline-flex items-center gap-2 hover:text-forest-deep">
@@ -45,14 +50,10 @@ export function SiteFooter() {
             );
 
             return (
-              <span key={item.label} className="flex items-center gap-5">
-                {"external" in item && item.external ? (
-                  <a href={item.href} target="_blank" rel="noreferrer">
-                    {content}
-                  </a>
-                ) : (
-                  <Link href={item.href}>{content}</Link>
-                )}
+              <span key={item.label} className="flex items-center gap-4 sm:gap-5">
+                <a href={item.href} target="_blank" rel="noreferrer">
+                  {content}
+                </a>
                 {index < social.length - 1 ? (
                   <span
                     aria-hidden
@@ -66,9 +67,12 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-mute sm:px-6 lg:px-8">
         <p>© 2026 Pecktous. Money that moves with you.</p>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-4">
           <Link href="/about" className="hover:text-forest-deep">
             About
+          </Link>
+          <Link href="/products" className="hover:text-forest-deep">
+            Products
           </Link>
           <Link href="/pricing" className="hover:text-forest-deep">
             Pricing

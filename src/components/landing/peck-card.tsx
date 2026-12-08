@@ -98,4 +98,3 @@ export function PeckCard({
   );
 }
 
-export const XprosCard = PeckCard;

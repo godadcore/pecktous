@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 
 export function CustomCursor() {
-  const [visible, setVisible] = useState(false);
   const [pressed, setPressed] = useState(false);
   const [hovering, setHovering] = useState(false);
   const dotRef = useRef<HTMLDivElement>(null);
@@ -13,17 +12,15 @@ export function CustomCursor() {
   const raf = useRef<number | null>(null);
 
   useEffect(() => {
-    const fine = window.matchMedia("(pointer: fine)").matches;
-    if (!fine) return;
+    const fine = window.matchMedia("(pointer: fine)");
+    if (!fine.matches) return;
 
     document.body.classList.add("has-custom-cursor");
-    setVisible(true);
 
     const move = (event: MouseEvent) => {
       pos.current.x = event.clientX;
       pos.current.y = event.clientY;
 
-      // Dot snaps immediately — no spring lag.
       if (dotRef.current) {
         dotRef.current.style.transform = `translate3d(${event.clientX}px, ${event.clientY}px, 0) translate(-50%, -50%)`;
       }
@@ -43,7 +40,6 @@ export function CustomCursor() {
     };
 
     const tick = () => {
-      // Ring catches up very quickly (almost 1:1).
       ring.current.x += (pos.current.x - ring.current.x) * 0.55;
       ring.current.y += (pos.current.y - ring.current.y) * 0.55;
 
@@ -70,14 +66,12 @@ export function CustomCursor() {
     };
   }, []);
 
-  if (!visible) return null;
-
   return (
     <>
       <div
         ref={dotRef}
         aria-hidden
-        className="pointer-events-none fixed top-0 left-0 z-[9999] will-change-transform"
+        className="pecktous-cursor pointer-events-none fixed top-0 left-0 z-[9999] hidden will-change-transform"
       >
         <div
           className="rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(27,67,50,0.35),0_8px_20px_rgba(27,67,50,0.25)] transition-[width,height,background-color] duration-100"
@@ -91,7 +85,7 @@ export function CustomCursor() {
       <div
         ref={ringRef}
         aria-hidden
-        className="pointer-events-none fixed top-0 left-0 z-[9998] will-change-transform"
+        className="pecktous-cursor pointer-events-none fixed top-0 left-0 z-[9998] hidden will-change-transform"
       >
         <div
           className="rounded-full border-2 shadow-[0_8px_24px_rgba(27,67,50,0.18)] transition-[width,height,border-color,background-color] duration-100"
