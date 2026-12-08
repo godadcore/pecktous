@@ -21,7 +21,7 @@ export function PaymentsSection() {
           className="relative pl-6"
         >
           <span className="absolute bottom-20 left-0 top-2 w-px bg-black/20" />
-          <h2 className="font-display text-[clamp(2.3rem,4.8vw,4.1rem)] font-medium leading-[0.98] tracking-[-0.035em] text-pros-ink">
+          <h2 className="font-display text-[clamp(2.2rem,4.5vw,3.7rem)] font-medium leading-[1.02] tracking-[-0.03em] text-pros-ink">
             Make
             <br />
             payments

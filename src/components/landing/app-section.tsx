@@ -35,21 +35,21 @@ export function AppSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.75 }}
-          className="relative overflow-visible rounded-[36px] bg-pros-lime px-5 pb-8 pt-6 sm:px-8 lg:px-12 lg:pb-10 lg:pt-8"
+          className="relative overflow-visible rounded-[36px] bg-pros-lime px-5 pb-6 pt-4 sm:px-8 lg:px-12 lg:pb-7 lg:pt-5"
         >
-          <div className="pointer-events-none absolute left-1/2 top-5 -translate-x-1/2">
+          <div className="pointer-events-none absolute left-1/2 top-4 -translate-x-1/2">
             <ProsLogo
               tone="white"
-              className="size-11 drop-shadow-[0_0_18px_rgba(255,255,255,0.9)]"
+              className="size-10 drop-shadow-[0_0_18px_rgba(255,255,255,0.9)]"
             />
           </div>
 
-          <div className="grid items-end gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-            <div className="relative mx-auto flex h-[300px] w-full max-w-[480px] items-end justify-center sm:h-[340px]">
+          <div className="grid items-end gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+            <div className="relative mx-auto flex h-[250px] w-full max-w-[480px] items-end justify-center sm:h-[280px]">
               <motion.div
                 animate={{ y: [0, -10, 0] }}
                 transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute left-4 top-0 z-10 h-[280px] w-[158px] sm:left-10 sm:h-[310px] sm:w-[176px]"
+                className="absolute left-4 -top-10 z-10 h-[270px] w-[150px] sm:left-10 sm:h-[300px] sm:w-[168px]"
               >
                 <PhoneShell className="h-full w-full text-white">
                   <p className="text-[11px] text-white/55">Home</p>
@@ -84,7 +84,7 @@ export function AppSection() {
               <motion.div
                 animate={{ y: [0, 10, 0] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute right-2 top-8 z-20 h-[280px] w-[158px] sm:right-8 sm:h-[310px] sm:w-[176px]"
+                className="absolute right-2 -top-2 z-20 h-[270px] w-[150px] sm:right-8 sm:h-[300px] sm:w-[168px]"
               >
                 <PhoneShell className="h-full w-full text-white">
                   <p className="text-[11px] text-white/55">Wallet</p>

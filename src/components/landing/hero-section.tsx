@@ -14,7 +14,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[32px] bg-[#9bb2bd] px-6 pb-24 pt-8 sm:px-10 sm:pt-10 lg:min-h-[520px] lg:px-14 lg:pb-28 lg:pt-12"
+          className="relative overflow-hidden rounded-[32px] bg-[#9bb2bd] px-6 pb-24 pt-8 sm:px-10 sm:pt-10 lg:min-h-[480px] lg:overflow-visible lg:px-14 lg:pb-28 lg:pt-12"
         >
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_72%_30%,rgba(255,255,255,0.22),transparent_38%)]" />
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#c3b2aa]/55 to-transparent" />
@@ -29,7 +29,7 @@ export function HeroSection() {
                 Send, receive and pay your all financial needs with your
                 convenient card.
               </p>
-              <h1 className="font-display text-[clamp(2.35rem,5.4vw,4.35rem)] font-semibold leading-[0.94] tracking-[-0.045em] text-white">
+              <h1 className="font-display text-[clamp(2.1rem,4.6vw,3.6rem)] font-semibold leading-[0.96] tracking-[-0.04em] text-white">
                 Smart
                 <br />
                 financial
@@ -55,12 +55,12 @@ export function HeroSection() {
               </div>
             </div>
 
-            <div className="relative mx-auto h-[300px] w-full max-w-[560px] sm:h-[340px] lg:h-[380px]">
+            <div className="relative mx-auto h-[280px] w-full max-w-[560px] overflow-visible sm:h-[320px] lg:h-[360px]">
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3, duration: 0.7 }}
-                className="absolute right-[18%] top-6 h-[240px] w-[250px] border border-white/85 sm:right-[22%] sm:h-[270px] sm:w-[280px]"
+                className="absolute right-[28%] top-8 h-[210px] w-[220px] border border-white/85 sm:right-[30%] sm:h-[240px] sm:w-[250px]"
               >
                 <span className="absolute -left-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
                 <span className="absolute -right-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
@@ -79,16 +79,19 @@ export function HeroSection() {
 
               <motion.div
                 initial={{ opacity: 0, x: 90, rotate: 28 }}
-                animate={{ opacity: 1, x: 0, rotate: -24 }}
+                animate={{ opacity: 1, x: 0, rotate: -22 }}
                 transition={{ delay: 0.4, duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute -right-8 top-16 sm:-right-6 sm:top-20 lg:-right-10"
+                className="absolute -right-16 top-20 sm:-right-20 sm:top-24 lg:-right-24"
               >
                 <div className="float-med">
-                  <XprosCard className="shadow-[0_28px_70px_rgba(0,0,0,0.28)]" showMeta={false} />
+                  <XprosCard
+                    className="shadow-[0_28px_70px_rgba(0,0,0,0.28)]"
+                    showMeta={false}
+                  />
                 </div>
               </motion.div>
 
-              <div className="absolute bottom-3 right-10 flex gap-2">
+              <div className="absolute bottom-3 right-16 flex gap-2">
                 <span className="size-2 rounded-full bg-white" />
                 <span className="size-2 rounded-full border border-white/80" />
               </div>
