@@ -6,7 +6,7 @@ Animated fintech marketing site for **Pecktous**.
 
 - Name: Pecktous
 - Palette: forest green + pastel purple
-- Custom cursor, Hugeicons, Framer Motion
+- Hugeicons, Framer Motion
 
 ## Pages
 
