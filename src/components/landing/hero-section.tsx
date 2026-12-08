@@ -6,35 +6,30 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { CreditCardIcon } from "@hugeicons/core-free-icons";
 import { XprosCard } from "./xpros-card";
 
-const pills = [
-  { label: "Profitable deposits", avatar: "/images/avatar-1.jpg", delay: 0.1 },
-  { label: "No commission", icon: true, delay: 0.25 },
-  { label: "Good cashback", avatar: "/images/avatar-2.jpg", delay: 0.4 },
-];
-
 export function HeroSection() {
   return (
     <section id="top" className="relative bg-pros-mist px-3 pb-0 pt-4 sm:px-5 lg:px-6">
       <div className="mx-auto max-w-[1280px]">
         <motion.div
-          initial={{ opacity: 0, y: 28, scale: 0.985 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-pros-sky via-[#a4bbc4] to-pros-sky-deep px-5 pb-28 pt-8 sm:px-8 sm:pt-10 lg:px-12 lg:pb-32 lg:pt-12"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
+          className="relative overflow-hidden rounded-[32px] bg-[#9bb2bd] px-6 pb-24 pt-8 sm:px-10 sm:pt-10 lg:min-h-[520px] lg:px-14 lg:pb-28 lg:pt-12"
         >
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_28%,rgba(255,255,255,0.28),transparent_42%)]" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_72%_30%,rgba(255,255,255,0.22),transparent_38%)]" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#c3b2aa]/55 to-transparent" />
 
-          <div className="relative z-10 grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="max-w-xl">
-              <div className="mb-8 flex items-center gap-3 text-[11px] font-medium tracking-[0.18em] text-white/80">
+          <div className="relative z-10 grid items-center gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+            <div className="max-w-[34rem]">
+              <div className="mb-5 flex items-center gap-3 text-[11px] font-medium tracking-[0.2em] text-white/75">
                 <span>01</span>
-                <span className="tracking-[0.35em] text-white/55">••••••••</span>
+                <span className="tracking-[0.42em]">••••••••</span>
               </div>
-              <p className="mb-6 max-w-[240px] text-[12px] leading-5 text-white/75">
+              <p className="mb-5 max-w-[220px] text-[12px] leading-5 text-white/70">
                 Send, receive and pay your all financial needs with your
                 convenient card.
               </p>
-              <h1 className="font-display text-[clamp(2.6rem,7vw,5.4rem)] font-semibold leading-[0.92] tracking-[-0.04em] text-white">
+              <h1 className="font-display text-[clamp(2.35rem,5.4vw,4.35rem)] font-semibold leading-[0.94] tracking-[-0.045em] text-white">
                 Smart
                 <br />
                 financial
@@ -48,30 +43,32 @@ export function HeroSection() {
                   className="chevron-pulse inline-flex items-center gap-3 rounded-full bg-pros-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-black"
                 >
                   Open a card
-                  <span className="flex items-center gap-0.5 text-[11px] tracking-widest">
+                  <span className="flex items-center gap-[1px] text-[11px] tracking-[0.2em]">
                     <span>&gt;</span>
                     <span>&gt;</span>
                     <span>&gt;</span>
                   </span>
                 </a>
-                <p className="max-w-[180px] text-[11px] leading-4 text-white/70">
+                <p className="max-w-[170px] text-[11px] leading-4 text-white/65">
                   Banking solution that works for you in easy way.
                 </p>
               </div>
             </div>
 
-            <div className="relative mx-auto min-h-[280px] w-full max-w-[520px] lg:min-h-[360px]">
+            <div className="relative mx-auto h-[300px] w-full max-w-[560px] sm:h-[340px] lg:h-[380px]">
               <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.35, duration: 0.8 }}
-                className="absolute right-2 top-2 h-[220px] w-[250px] rounded-[18px] border border-white/70 sm:right-8 sm:top-4 sm:h-[260px] sm:w-[280px]"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.3, duration: 0.7 }}
+                className="absolute right-[18%] top-6 h-[240px] w-[250px] border border-white/85 sm:right-[22%] sm:h-[270px] sm:w-[280px]"
               >
-                <div className="absolute -left-1 -top-1 size-2 rounded-full bg-white" />
-                <div className="absolute -right-1 -top-1 size-2 rounded-full bg-white" />
-                <div className="absolute -bottom-1 -left-1 size-2 rounded-full bg-white" />
-                <div className="absolute -bottom-1 -right-1 size-2 rounded-full bg-white" />
-                <p className="absolute bottom-4 left-4 max-w-[90px] text-[10px] font-medium uppercase leading-3 tracking-[0.16em] text-white/85">
+                <span className="absolute -left-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
+                <span className="absolute -right-[3px] -top-[3px] size-[6px] rounded-full bg-white" />
+                <span className="absolute -bottom-[3px] -left-[3px] size-[6px] rounded-full bg-white" />
+                <span className="absolute -bottom-[3px] -right-[3px] size-[6px] rounded-full bg-white" />
+                <span className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-white/35" />
+                <span className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-white/35" />
+                <p className="absolute bottom-5 left-5 text-[10px] font-semibold uppercase leading-[1.15] tracking-[0.18em] text-white/90">
                   Easy
                   <br />
                   Protected
@@ -81,100 +78,111 @@ export function HeroSection() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, x: 80, rotate: 18 }}
-                animate={{ opacity: 1, x: 0, rotate: -18 }}
-                transition={{ delay: 0.45, duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute right-0 top-10 sm:right-4 sm:top-16"
+                initial={{ opacity: 0, x: 90, rotate: 28 }}
+                animate={{ opacity: 1, x: 0, rotate: -24 }}
+                transition={{ delay: 0.4, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                className="absolute -right-8 top-16 sm:-right-6 sm:top-20 lg:-right-10"
               >
-                <XprosCard className="float-med origin-center shadow-[0_30px_70px_rgba(0,0,0,0.25)]" />
+                <div className="float-med">
+                  <XprosCard className="shadow-[0_28px_70px_rgba(0,0,0,0.28)]" showMeta={false} />
+                </div>
               </motion.div>
 
-              <div className="absolute bottom-2 right-8 flex gap-2">
+              <div className="absolute bottom-3 right-10 flex gap-2">
                 <span className="size-2 rounded-full bg-white" />
                 <span className="size-2 rounded-full border border-white/80" />
               </div>
             </div>
           </div>
-
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-pros-sand/80 to-transparent" />
         </motion.div>
 
-        <div className="relative z-20 -mt-16 overflow-hidden rounded-b-[28px] bg-[linear-gradient(180deg,#d7cdc7_0%,#e8dbd5_45%,#efe6e1_100%)] px-4 pb-5 pt-10 sm:-mt-20 sm:px-8">
-          <div className="flex items-end gap-3 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="relative z-20 -mt-14 overflow-hidden rounded-b-[28px] bg-[linear-gradient(180deg,#d9cfc8_0%,#e8dbd5_55%,#efe6e1_100%)] px-4 pb-5 pt-8 sm:-mt-16 sm:px-8">
+          <div className="flex items-end gap-3 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <motion.div
-              initial={{ y: 40, opacity: 0 }}
+              initial={{ y: 36, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.55, duration: 0.7 }}
-              className="float-slow relative h-28 w-28 shrink-0 overflow-hidden rounded-[22px] bg-[#5d5a57]"
+              transition={{ delay: 0.55, duration: 0.65 }}
+              className="float-slow relative h-[7.25rem] w-[7.25rem] shrink-0 overflow-hidden rounded-[22px] bg-[#6a6763]"
             >
-              <Image
-                src="/images/avatar-3.jpg"
-                alt=""
-                fill
-                className="object-cover opacity-70 grayscale"
-              />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#9a9690,transparent_55%),repeating-linear-gradient(115deg,rgba(255,255,255,0.08)_0_2px,transparent_2px_8px)]" />
             </motion.div>
 
             <motion.div
-              initial={{ y: 50, opacity: 0 }}
+              initial={{ y: 42, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.62, duration: 0.7 }}
-              className="float-med relative h-32 w-36 shrink-0 overflow-hidden rounded-[24px] bg-[#d45d5d]"
+              transition={{ delay: 0.62, duration: 0.65 }}
+              className="float-med relative h-32 w-36 shrink-0 overflow-hidden rounded-[24px] bg-[#d85f5f]"
             >
+              <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_70%_30%,#fff,transparent_45%)]" />
               <Image
                 src="/images/avatar-1.jpg"
                 alt=""
                 width={56}
                 height={56}
-                className="absolute left-3 top-3 size-10 rounded-full object-cover ring-2 ring-white/70"
+                className="absolute left-3 top-3 size-10 rounded-full object-cover ring-2 ring-white/75"
               />
             </motion.div>
 
             <motion.div
-              initial={{ y: 45, opacity: 0 }}
+              initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.7, duration: 0.7 }}
-              className="float-fast grid h-28 w-28 shrink-0 place-items-center rounded-[22px] bg-pros-lime text-pros-ink"
+              transition={{ delay: 0.7, duration: 0.65 }}
+              className="float-fast grid h-[7.25rem] w-[7.25rem] shrink-0 place-items-center rounded-[22px] bg-pros-lime text-pros-ink"
             >
               <HugeiconsIcon icon={CreditCardIcon} size={34} strokeWidth={1.6} />
             </motion.div>
 
-            {pills.map((pill) => (
-              <motion.div
-                key={pill.label}
-                initial={{ y: 36, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ delay: 0.75 + pill.delay, duration: 0.65 }}
-                className="float-med flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/90 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_30px_rgba(0,0,0,0.08)] backdrop-blur"
-              >
-                {pill.avatar ? (
-                  <Image
-                    src={pill.avatar}
-                    alt=""
-                    width={28}
-                    height={28}
-                    className="size-7 rounded-full object-cover"
-                  />
-                ) : (
-                  <span className="grid size-7 place-items-center rounded-full bg-pros-ink text-white">
-                    <HugeiconsIcon
-                      icon={CreditCardIcon}
-                      size={14}
-                      strokeWidth={1.8}
-                    />
-                  </span>
-                )}
-                {pill.label}
-              </motion.div>
-            ))}
+            <motion.div
+              initial={{ y: 34, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              transition={{ delay: 0.78, duration: 0.6 }}
+              className="float-med flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
+            >
+              <Image
+                src="/images/avatar-1.jpg"
+                alt=""
+                width={28}
+                height={28}
+                className="size-7 rounded-full object-cover"
+              />
+              Profitable deposits
+            </motion.div>
 
             <motion.div
-              initial={{ y: 40, opacity: 0 }}
+              initial={{ y: 34, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 1.1, duration: 0.7 }}
-              className="float-slow h-28 w-36 shrink-0 overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_30%_20%,#dce9ef,#7ea0ad_70%)]"
+              transition={{ delay: 0.86, duration: 0.6 }}
+              className="float-slow flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
             >
-              <div className="h-full w-full bg-[linear-gradient(135deg,transparent_30%,rgba(255,255,255,0.35)_50%,transparent_70%)]" />
+              <span className="grid size-7 place-items-center rounded-full bg-pros-ink text-white">
+                <HugeiconsIcon icon={CreditCardIcon} size={13} strokeWidth={1.8} />
+              </span>
+              No commission
+            </motion.div>
+
+            <motion.div
+              initial={{ y: 34, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              transition={{ delay: 0.94, duration: 0.6 }}
+              className="float-fast flex h-12 shrink-0 items-center gap-2 rounded-full bg-white/92 px-3 text-[12px] font-medium text-pros-ink shadow-[0_10px_28px_rgba(0,0,0,0.08)]"
+            >
+              <Image
+                src="/images/avatar-2.jpg"
+                alt=""
+                width={28}
+                height={28}
+                className="size-7 rounded-full object-cover"
+              />
+              Good cashback
+            </motion.div>
+
+            <motion.div
+              initial={{ y: 38, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              transition={{ delay: 1.02, duration: 0.65 }}
+              className="float-slow h-[7.25rem] w-36 shrink-0 overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_30%_20%,#e4eef2,#7ea0ad_72%)]"
+            >
+              <div className="h-full w-full bg-[linear-gradient(135deg,transparent_28%,rgba(255,255,255,0.4)_48%,transparent_68%)]" />
             </motion.div>
           </div>
         </div>

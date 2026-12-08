@@ -44,7 +44,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2 sm:gap-3">
           <a
             href="#login"
-            className="rounded-full px-3 py-2 text-[13px] font-medium text-pros-ink/70 transition-colors hover:text-pros-ink"
+            className="rounded-full bg-black/[0.04] px-3.5 py-2 text-[13px] font-medium text-pros-ink/75 transition-colors hover:bg-black/[0.07] hover:text-pros-ink"
           >
             Log in
           </a>

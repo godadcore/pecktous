@@ -18,9 +18,9 @@ function PhoneShell({
 }) {
   return (
     <div
-      className={`relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#111] shadow-[0_30px_60px_rgba(0,0,0,0.28)] ${className}`}
+      className={`relative overflow-hidden rounded-[2rem] border border-black/20 bg-[#0f0f0f] shadow-[0_30px_60px_rgba(0,0,0,0.28)] ${className}`}
     >
-      <div className="absolute left-1/2 top-2 z-20 h-4 w-24 -translate-x-1/2 rounded-full bg-black/80" />
+      <div className="absolute left-1/2 top-2 z-20 h-4 w-24 -translate-x-1/2 rounded-full bg-black" />
       <div className="relative h-full px-3 pb-4 pt-8">{children}</div>
     </div>
   );
@@ -28,25 +28,28 @@ function PhoneShell({
 
 export function AppSection() {
   return (
-    <section id="app" className="bg-white px-4 py-10 sm:px-6 lg:px-8 lg:py-16">
+    <section id="app" className="bg-white px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
       <div className="mx-auto max-w-[1280px]">
         <motion.div
-          initial={{ opacity: 0, y: 28 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.8 }}
-          className="relative overflow-hidden rounded-[36px] bg-pros-lime px-5 py-10 sm:px-8 lg:px-12 lg:py-14"
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.75 }}
+          className="relative overflow-visible rounded-[36px] bg-pros-lime px-5 pb-8 pt-6 sm:px-8 lg:px-12 lg:pb-10 lg:pt-8"
         >
-          <div className="pointer-events-none absolute left-1/2 top-8 -translate-x-1/2 opacity-90">
-            <ProsLogo tone="white" className="size-12 drop-shadow-[0_0_24px_rgba(255,255,255,0.85)]" />
+          <div className="pointer-events-none absolute left-1/2 top-5 -translate-x-1/2">
+            <ProsLogo
+              tone="white"
+              className="size-11 drop-shadow-[0_0_18px_rgba(255,255,255,0.9)]"
+            />
           </div>
 
-          <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-            <div className="relative mx-auto flex h-[360px] w-full max-w-[460px] items-end justify-center sm:h-[420px]">
+          <div className="grid items-end gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+            <div className="relative mx-auto flex h-[300px] w-full max-w-[480px] items-end justify-center sm:h-[340px]">
               <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute left-2 top-8 z-10 h-[300px] w-[168px] sm:left-8 sm:h-[340px] sm:w-[190px]"
+                animate={{ y: [0, -10, 0] }}
+                transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute left-4 top-0 z-10 h-[280px] w-[158px] sm:left-10 sm:h-[310px] sm:w-[176px]"
               >
                 <PhoneShell className="h-full w-full text-white">
                   <p className="text-[11px] text-white/55">Home</p>
@@ -81,14 +84,14 @@ export function AppSection() {
               <motion.div
                 animate={{ y: [0, 10, 0] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute right-0 top-16 z-20 h-[300px] w-[168px] sm:right-6 sm:h-[340px] sm:w-[190px]"
+                className="absolute right-2 top-8 z-20 h-[280px] w-[158px] sm:right-8 sm:h-[310px] sm:w-[176px]"
               >
                 <PhoneShell className="h-full w-full text-white">
                   <p className="text-[11px] text-white/55">Wallet</p>
                   <div className="mt-4 space-y-3">
-                    <div className="rounded-2xl bg-[#1c1c1c] p-3 ring-1 ring-white/10">
+                    <div className="rounded-2xl bg-[#171717] p-3 ring-1 ring-white/10">
                       <p className="text-xs font-semibold">XPROS</p>
-                      <div className="mt-4 flex items-end justify-between">
+                      <div className="mt-5 flex items-end justify-between">
                         <span className="text-[10px] text-white/50">•••• 0194</span>
                         <div className="size-10 text-white">
                           <svg viewBox="0 0 64 64" fill="none" className="size-full">
@@ -97,18 +100,13 @@ export function AppSection() {
                               stroke="currentColor"
                               strokeWidth="1.5"
                             />
-                            <path
-                              d="M22 28c4 3 12 3 16 0"
-                              stroke="currentColor"
-                              strokeWidth="1.5"
-                            />
                           </svg>
                         </div>
                       </div>
                     </div>
-                    <div className="rounded-2xl bg-pros-lime p-3 text-pros-ink">
+                    <div className="rounded-2xl bg-[#9ec8d6] p-3 text-pros-ink">
                       <p className="text-xs font-semibold">XPROS</p>
-                      <div className="mt-4 flex items-end justify-between">
+                      <div className="mt-5 flex items-end justify-between">
                         <span className="text-[10px] text-black/50">•••• 4829</span>
                         <div className="size-10">
                           <WireGlobe stroke="#0b0b0b" />
@@ -120,13 +118,13 @@ export function AppSection() {
               </motion.div>
             </div>
 
-            <div className="flex flex-col items-start gap-4 lg:items-end lg:pt-10">
+            <div className="flex flex-col items-start gap-3 pb-4 lg:items-end lg:pb-8">
               <a
                 href="#signup"
                 className="chevron-pulse inline-flex items-center gap-3 rounded-full bg-pros-ink px-5 py-3 text-sm font-semibold text-white transition hover:scale-[1.02]"
               >
                 Open a card
-                <span className="flex items-center gap-0.5 text-[11px] tracking-widest">
+                <span className="flex items-center gap-[1px] text-[11px] tracking-[0.2em]">
                   <span>&gt;</span>
                   <span>&gt;</span>
                   <span>&gt;</span>

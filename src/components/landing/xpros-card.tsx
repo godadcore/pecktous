@@ -5,84 +5,87 @@ type XprosCardProps = {
   className?: string;
   tone?: "lime" | "black";
   compact?: boolean;
+  showMeta?: boolean;
 };
 
 export function XprosCard({
   className,
   tone = "lime",
   compact = false,
+  showMeta = true,
 }: XprosCardProps) {
   const isLime = tone === "lime";
 
   return (
     <div
       className={cn(
-        "relative overflow-hidden rounded-[1.35rem] shadow-[0_24px_60px_rgba(0,0,0,0.18)]",
-        compact ? "h-[148px] w-[240px]" : "h-[210px] w-[340px]",
+        "relative overflow-hidden rounded-[1.1rem]",
+        compact ? "h-[132px] w-[220px]" : "h-[230px] w-[370px]",
         isLime ? "bg-pros-lime text-pros-ink" : "bg-pros-ink text-white",
         className,
       )}
     >
-      <div className="absolute inset-0 opacity-[0.18]">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(255,255,255,0.55),transparent_45%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,transparent_40%,rgba(0,0,0,0.08)_100%)]" />
-      </div>
+      <div
+        className={cn(
+          "absolute inset-0 opacity-30",
+          isLime
+            ? "bg-[radial-gradient(circle_at_15%_20%,rgba(255,255,255,0.7),transparent_40%)]"
+            : "bg-[radial-gradient(circle_at_15%_20%,rgba(255,255,255,0.18),transparent_40%)]",
+        )}
+      />
 
       <div className="relative z-10 flex h-full flex-col justify-between p-5">
         <div className="flex items-start justify-between gap-3">
-          <div>
-            <p
-              className={cn(
-                "font-display text-[1.35rem] font-semibold tracking-tight",
-                compact && "text-lg",
-              )}
-            >
-              XPROS
-            </p>
-            <p
-              className={cn(
-                "mt-1 text-[10px] uppercase tracking-[0.18em]",
-                isLime ? "text-black/55" : "text-white/55",
-              )}
-            >
-              Infinite banking
-            </p>
-          </div>
-          <div
+          <p
             className={cn(
-              "rounded-md border px-1.5 py-1 text-[9px] font-medium uppercase tracking-wider",
-              isLime
-                ? "border-black/20 text-black/70"
-                : "border-white/25 text-white/70",
+              "font-display font-semibold tracking-tight",
+              compact ? "text-lg" : "text-[1.55rem]",
             )}
           >
-            Contactless
-          </div>
-        </div>
-
-        <div className="flex items-end justify-between gap-4">
-          <div className="space-y-3">
+            XPROS
+          </p>
+          {showMeta ? (
             <div
               className={cn(
-                "h-8 w-11 rounded-md",
-                isLime
-                  ? "bg-gradient-to-br from-[#f4f1ea] via-[#cfc7b8] to-[#8f8778]"
-                  : "bg-gradient-to-br from-[#d9d5cc] via-[#9f9788] to-[#5d574d]",
+                "mt-1 size-5",
+                isLime ? "text-pros-ink/70" : "text-white/70",
               )}
-            />
-            <p
-              className={cn(
-                "font-mono text-xs tracking-[0.22em]",
-                isLime ? "text-black/70" : "text-white/70",
-              )}
+              aria-hidden
             >
-              4829  ••••  ••••  0194
-            </p>
-          </div>
+              <svg viewBox="0 0 24 24" fill="none" className="size-full">
+                <path
+                  d="M7 10.5c0-1.2.7-2.2 1.8-2.7M17 10.5c0-1.2-.7-2.2-1.8-2.7"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M6 14.5c1.8 2.2 4.2 3.4 6 3.4s4.2-1.2 6-3.4"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                />
+                <circle cx="9" cy="9.2" r="1.1" fill="currentColor" />
+                <circle cx="15" cy="9.2" r="1.1" fill="currentColor" />
+              </svg>
+            </div>
+          ) : null}
+        </div>
+
+        <div className="flex items-end justify-between gap-3">
+          <div
+            className={cn(
+              "rounded-[6px]",
+              compact ? "h-7 w-10" : "h-9 w-12",
+              isLime
+                ? "bg-gradient-to-br from-[#f7f3ea] via-[#d2c7b2] to-[#8d8374]"
+                : "bg-gradient-to-br from-[#d8d3c8] via-[#9a9183] to-[#5a544b]",
+            )}
+          />
           <div
             className={cn(
               "shrink-0",
-              compact ? "size-16" : "size-24",
+              compact ? "size-14" : "size-[5.5rem]",
               isLime ? "text-pros-ink" : "text-white",
             )}
           >

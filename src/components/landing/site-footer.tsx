@@ -25,7 +25,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-4 py-5 text-xs text-pros-mute sm:px-6 lg:px-8">
         <p>© 2026 PROS. Smart financial service.</p>
-        <p>Built from a Pinterest motion reference.</p>
+        <p>Open a card · Get the App</p>
       </div>
     </footer>
   );

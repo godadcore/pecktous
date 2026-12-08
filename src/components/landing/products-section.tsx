@@ -23,7 +23,7 @@ export function ProductsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-pros-ink">
+            <h2 className="font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-medium leading-[1.02] tracking-[-0.035em] text-pros-ink">
               Convenience,
               <br />
               security, trust,
